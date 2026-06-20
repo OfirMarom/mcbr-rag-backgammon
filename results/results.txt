@@ -1,0 +1,461 @@
+10
+num
+10
+Mean
+1 None precision 0.4133333333333333
+1 None recall 0.010621849031313805
+1 None f1_score 0.020421436327206673
+1 None mrr 0.4133333333333333
+1 None ndcg 0.4133333333333333
+1 (0, 1) precision 0.42666666666666664
+1 (0, 1) recall 0.011038703535320457
+1 (0, 1) f1_score 0.021214662620195883
+1 (0, 1) mrr 0.42666666666666664
+1 (0, 1) ndcg 0.42666666666666664
+1 (1, 0) precision 0.4966666666666666
+1 (1, 0) recall 0.013625506469756455
+1 (1, 0) f1_score 0.02612138395995839
+1 (1, 0) mrr 0.4966666666666666
+1 (1, 0) ndcg 0.4966666666666666
+1 (1, 1) precision 0.47000000000000003
+1 (1, 1) recall 0.012853184791239211
+1 (1, 1) f1_score 0.02464650109945211
+1 (1, 1) mrr 0.47000000000000003
+1 (1, 1) ndcg 0.47000000000000003
+1 (1, 0.1) precision 0.47000000000000003
+1 (1, 0.1) recall 0.013058524475506627
+1 (1, 0.1) f1_score 0.025019268764072667
+1 (1, 0.1) mrr 0.47000000000000003
+1 (1, 0.1) ndcg 0.47000000000000003
+1 (1, 0.01) precision 0.4966666666666667
+1 (1, 0.01) recall 0.013889638881197023
+1 (1, 0.01) f1_score 0.02663019058901747
+1 (1, 0.01) mrr 0.4966666666666667
+1 (1, 0.01) ndcg 0.4966666666666667
+1 (1, 0.001) precision 0.47333333333333333
+1 (1, 0.001) recall 0.013063960843216024
+1 (1, 0.001) f1_score 0.02503823213206663
+1 (1, 0.001) mrr 0.47333333333333333
+1 (1, 0.001) ndcg 0.47333333333333333
+1 (1, 0.0001) precision 0.49333333333333335
+1 (1, 0.0001) recall 0.013727937307630283
+1 (1, 0.0001) f1_score 0.026321342428284517
+1 (1, 0.0001) mrr 0.49333333333333335
+1 (1, 0.0001) ndcg 0.49333333333333335
+2 None precision 0.37
+2 None recall 0.018769857882516998
+2 None f1_score 0.034792214259596214
+2 None mrr 0.45499999999999996
+2 None ndcg 0.379806090039673
+2 (0, 1) precision 0.3933333333333333
+2 (0, 1) recall 0.020138844190574996
+2 (0, 1) f1_score 0.037327675741208204
+2 (0, 1) mrr 0.4750000000000001
+2 (0, 1) ndcg 0.4008764795176972
+2 (1, 0) precision 0.4583333333333333
+2 (1, 0) recall 0.025315591837472683
+2 (1, 0) f1_score 0.04661467274121333
+2 (1, 0) mrr 0.5266666666666667
+2 (1, 0) ndcg 0.46700795144535184
+2 (1, 1) precision 0.43000000000000005
+2 (1, 1) recall 0.023322855457259376
+2 (1, 1) f1_score 0.0430519339388732
+2 (1, 1) mrr 0.5100000000000001
+2 (1, 1) ndcg 0.43905177542123675
+2 (1, 0.1) precision 0.43833333333333335
+2 (1, 0.1) recall 0.023649407983162105
+2 (1, 0.1) f1_score 0.04363970877248256
+2 (1, 0.1) mrr 0.5149999999999999
+2 (1, 0.1) ndcg 0.445499322208479
+2 (1, 0.01) precision 0.46333333333333326
+2 (1, 0.01) recall 0.025415391489346073
+2 (1, 0.01) f1_score 0.04687253930499276
+2 (1, 0.01) mrr 0.5366666666666668
+2 (1, 0.01) ndcg 0.4708764795176973
+2 (1, 0.001) precision 0.45000000000000007
+2 (1, 0.001) recall 0.024869007928814822
+2 (1, 0.001) f1_score 0.04582298223890374
+2 (1, 0.001) mrr 0.5183333333333333
+2 (1, 0.001) ndcg 0.4552802023290547
+2 (1, 0.0001) precision 0.46500000000000014
+2 (1, 0.0001) recall 0.025450208102449988
+2 (1, 0.0001) f1_score 0.04696625866973954
+2 (1, 0.0001) mrr 0.535
+2 (1, 0.0001) ndcg 0.4714116742567094
+3 None precision 0.33888888888888885
+3 None recall 0.025112804269380007
+3 None f1_score 0.04513134626255248
+3 None mrr 0.4727777777777778
+3 None ndcg 0.35560552143806995
+3 (0, 1) precision 0.3544444444444444
+3 (0, 1) recall 0.026602958285289052
+3 (0, 1) f1_score 0.04776552066042652
+3 (0, 1) mrr 0.4872222222222223
+3 (0, 1) ndcg 0.3717319681505689
+3 (1, 0) precision 0.4288888888888889
+3 (1, 0) recall 0.03526130947546364
+3 (1, 0) f1_score 0.06262828951789215
+3 (1, 0) mrr 0.5433333333333333
+3 (1, 0) ndcg 0.44424606751117574
+3 (1, 1) precision 0.3966666666666666
+3 (1, 1) recall 0.0307047892484864
+3 (1, 1) f1_score 0.05496172487316932
+3 (1, 1) mrr 0.5255555555555557
+3 (1, 1) ndcg 0.41346393630113776
+3 (1, 0.1) precision 0.3933333333333333
+3 (1, 0.1) recall 0.03158619152840754
+3 (1, 0.1) f1_score 0.05627967649224567
+3 (1, 0.1) mrr 0.5261111111111111
+3 (1, 0.1) ndcg 0.41214158513693216
+3 (1, 0.01) precision 0.4422222222222222
+3 (1, 0.01) recall 0.036428673408613214
+3 (1, 0.01) f1_score 0.06469217198997494
+3 (1, 0.01) mrr 0.5511111111111112
+3 (1, 0.01) ndcg 0.4542460675111757
+3 (1, 0.001) precision 0.4211111111111111
+3 (1, 0.001) recall 0.03532972615033896
+3 (1, 0.001) f1_score 0.06263886496653451
+3 (1, 0.001) mrr 0.5361111111111111
+3 (1, 0.001) ndcg 0.43370584755700803
+3 (1, 0.0001) precision 0.43666666666666665
+3 (1, 0.0001) recall 0.036026537647641
+3 (1, 0.0001) f1_score 0.06406884147494415
+3 (1, 0.0001) mrr 0.5538888888888889
+3 (1, 0.0001) ndcg 0.4499628972373114
+4 None precision 0.3283333333333333
+4 None recall 0.03155493819272625
+4 None f1_score 0.05517655286567534
+4 None mrr 0.49027777777777776
+4 None ndcg 0.3456962769947128
+4 (0, 1) precision 0.33666666666666667
+4 (0, 1) recall 0.03312263013571445
+4 (0, 1) f1_score 0.05773159653023485
+4 (0, 1) mrr 0.49722222222222223
+4 (0, 1) ndcg 0.3568697234690169
+4 (1, 0) precision 0.41833333333333333
+4 (1, 0) recall 0.04482007223597694
+4 (1, 0) f1_score 0.0770896517709947
+4 (1, 0) mrr 0.5533333333333333
+4 (1, 0) ndcg 0.4345653847072214
+4 (1, 1) precision 0.37833333333333335
+4 (1, 1) recall 0.03813339753787631
+4 (1, 1) f1_score 0.06625502597677049
+4 (1, 1) mrr 0.5372222222222222
+4 (1, 1) ndcg 0.3983105000815306
+4 (1, 0.1) precision 0.3775
+4 (1, 0.1) recall 0.040058655595132865
+4 (1, 0.1) f1_score 0.0690897042283226
+4 (1, 0.1) mrr 0.5361111111111111
+4 (1, 0.1) ndcg 0.3983313228024555
+4 (1, 0.01) precision 0.4208333333333333
+4 (1, 0.01) recall 0.044497434552029945
+4 (1, 0.01) f1_score 0.07666420560979315
+4 (1, 0.01) mrr 0.5611111111111111
+4 (1, 0.01) ndcg 0.4378402832563767
+4 (1, 0.001) precision 0.41083333333333333
+4 (1, 0.001) recall 0.04457012814927428
+4 (1, 0.001) f1_score 0.07659107869080556
+4 (1, 0.001) mrr 0.5477777777777778
+4 (1, 0.001) ndcg 0.4246764157238959
+4 (1, 0.0001) precision 0.41916666666666663
+4 (1, 0.0001) recall 0.04552496490567805
+4 (1, 0.0001) f1_score 0.07826073375088907
+4 (1, 0.0001) mrr 0.5630555555555554
+4 (1, 0.0001) ndcg 0.435958507210798
+5 None precision 0.3166666666666667
+5 None recall 0.0370920239825603
+5 None f1_score 0.06332929232574154
+5 None mrr 0.4969444444444444
+5 None ndcg 0.3357645411042258
+5 (0, 1) precision 0.31999999999999995
+5 (0, 1) recall 0.03875261294426453
+5 (0, 1) f1_score 0.06572274823766397
+5 (0, 1) mrr 0.5065555555555556
+5 (0, 1) ndcg 0.3432852233759165
+5 (1, 0) precision 0.41533333333333333
+5 (1, 0) recall 0.05442660816140291
+5 (1, 0) f1_score 0.09094674943643015
+5 (1, 0) mrr 0.5646666666666664
+5 (1, 0) ndcg 0.4304675809858409
+5 (1, 1) precision 0.3686666666666667
+5 (1, 1) recall 0.04604241417323416
+5 (1, 1) f1_score 0.07766612098343717
+5 (1, 1) mrr 0.5452222222222222
+5 (1, 1) ndcg 0.3893478156234266
+5 (1, 0.1) precision 0.366
+5 (1, 0.1) recall 0.04840765575712501
+5 (1, 0.1) f1_score 0.08084637246889174
+5 (1, 0.1) mrr 0.5421111111111111
+5 (1, 0.1) ndcg 0.38805385552251503
+5 (1, 0.01) precision 0.398
+5 (1, 0.01) recall 0.051185926992568506
+5 (1, 0.01) f1_score 0.08573186159081947
+5 (1, 0.01) mrr 0.5644444444444443
+5 (1, 0.01) ndcg 0.4206296387241496
+5 (1, 0.001) precision 0.3993333333333333
+5 (1, 0.001) recall 0.053302742786722666
+5 (1, 0.001) f1_score 0.08883843517611986
+5 (1, 0.001) mrr 0.5577777777777777
+5 (1, 0.001) ndcg 0.41531584106887287
+5 (1, 0.0001) precision 0.39666666666666667
+5 (1, 0.0001) recall 0.05225521685404662
+5 (1, 0.0001) f1_score 0.08740903569966685
+5 (1, 0.0001) mrr 0.5697222222222222
+5 (1, 0.0001) ndcg 0.4189947612504919
+Mean2
+None precision 0.3534444444444444
+None recall 0.024630294671699474
+None f1_score 0.04377016840815445
+None mrr 0.4656666666666666
+None ndcg 0.366041152582003
+(0, 1) precision 0.36622222222222217
+(0, 1) recall 0.0259311498182327
+(0, 1) f1_score 0.045952440757945884
+(0, 1) mrr 0.47853333333333337
+(0, 1) ndcg 0.3798860122359732
+(1, 0) precision 0.4435111111111111
+(1, 0) recall 0.034689817636014524
+(1, 0) f1_score 0.06068014948529774
+(1, 0) mrr 0.5369333333333334
+(1, 0) ndcg 0.45459073026325125
+(1, 1) precision 0.40873333333333334
+(1, 1) recall 0.03021132824161909
+(1, 1) f1_score 0.05331626137434046
+(1, 1) mrr 0.5176000000000001
+(1, 1) ndcg 0.42203480548546635
+(1, 0.1) precision 0.40903333333333336
+(1, 0.1) recall 0.03135208706786683
+(1, 0.1) f1_score 0.054974946145203055
+(1, 0.1) mrr 0.5178666666666667
+(1, 0.1) ndcg 0.42280521713407637
+(1, 0.01) precision 0.4442111111111111
+(1, 0.01) recall 0.03428341306475095
+(1, 0.01) f1_score 0.06011819381691956
+(1, 0.01) mrr 0.542
+(1, 0.01) ndcg 0.4560518271352132
+(1, 0.001) precision 0.4309222222222223
+(1, 0.001) recall 0.03422711317167335
+(1, 0.001) f1_score 0.05978591864088606
+(1, 0.001) mrr 0.5266666666666666
+(1, 0.001) ndcg 0.440462328002433
+(1, 0.0001) precision 0.4421666666666667
+(1, 0.0001) recall 0.03459697296348919
+(1, 0.0001) f1_score 0.060605242404704815
+(1, 0.0001) mrr 0.5429999999999999
+(1, 0.0001) ndcg 0.4539322346577289
+
+
+10
+
+Llama-3-70b-chat-hf rag_off rouge1 0.28636283568406273
+Llama-3-70b-chat-hf rag_off rouge2 0.044970878100612934
+Llama-3-70b-chat-hf rag_off rougeL 0.1471465283690717
+Llama-3-70b-chat-hf rag_off all-mpnet-base-v2 0.571958601474762
+Llama-3-70b-chat-hf rag_off all-roberta-large-v1 0.5922073721885681
+Llama-3-70b-chat-hf rag_off all-MiniLM-L12-v2 0.571958601474762
+
+Llama-3-70b-chat-hf rag_on rouge1 0.3046990343870407
+Llama-3-70b-chat-hf rag_on rouge2 0.06144793812840813
+Llama-3-70b-chat-hf rag_on rougeL 0.16090372354021382
+Llama-3-70b-chat-hf rag_on all-mpnet-base-v2 0.6268297433853149
+Llama-3-70b-chat-hf rag_on all-roberta-large-v1 0.6583915948867798
+Llama-3-70b-chat-hf rag_on all-MiniLM-L12-v2 0.6268297433853149
+
+
+10
+
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rouge1 0.28502287375142027
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rouge2 0.047916509990160915
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rougeL 0.15022646363786776
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-mpnet-base-v2 0.6035671234130859
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-roberta-large-v1 0.6394849419593811
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.6035671234130859
+
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rouge1 0.2830848441347425
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rouge2 0.05246074936624332
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rougeL 0.14929172367105742
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-mpnet-base-v2 0.618249237537384
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-roberta-large-v1 0.6509822607040405
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.618249237537384
+
+
+10
+
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rouge1 0.2906939886530432
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rouge2 0.04614456084766396
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rougeL 0.1495743404723747
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-mpnet-base-v2 0.5828989744186401
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-roberta-large-v1 0.6151071786880493
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.5828989744186401
+
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rouge1 0.30348323401750726
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rouge2 0.058548600172092666
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rougeL 0.1625505441055924
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-mpnet-base-v2 0.6318660378456116
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-roberta-large-v1 0.6649928092956543
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.6318660378456116
+
+
+10
+
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rouge1 0.2763006847587762
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rouge2 0.04402568503503805
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rougeL 0.15184672160198656
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-mpnet-base-v2 0.5701680183410645
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-roberta-large-v1 0.6069084405899048
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.5701680183410645
+
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rouge1 0.27190454206438447
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rouge2 0.04837395499356365
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rougeL 0.14567911528392719
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-mpnet-base-v2 0.6143814921379089
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-roberta-large-v1 0.6501639485359192
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.6143814921379089
+
+
+10
+
+Mixtral-8x7B-Instruct-v0.1 rag_off rouge1 0.27323350063398405
+Mixtral-8x7B-Instruct-v0.1 rag_off rouge2 0.03903352283233111
+Mixtral-8x7B-Instruct-v0.1 rag_off rougeL 0.1397697389594382
+Mixtral-8x7B-Instruct-v0.1 rag_off all-mpnet-base-v2 0.5825777053833008
+Mixtral-8x7B-Instruct-v0.1 rag_off all-roberta-large-v1 0.6236129999160767
+Mixtral-8x7B-Instruct-v0.1 rag_off all-MiniLM-L12-v2 0.5825777053833008
+
+Mixtral-8x7B-Instruct-v0.1 rag_on rouge1 0.2669596156242176
+Mixtral-8x7B-Instruct-v0.1 rag_on rouge2 0.04743574271021487
+Mixtral-8x7B-Instruct-v0.1 rag_on rougeL 0.1449831595710302
+Mixtral-8x7B-Instruct-v0.1 rag_on all-mpnet-base-v2 0.6024550795555115
+Mixtral-8x7B-Instruct-v0.1 rag_on all-roberta-large-v1 0.6412510275840759
+Mixtral-8x7B-Instruct-v0.1 rag_on all-MiniLM-L12-v2 0.6024550795555115
+
+
+10
+
+Qwen2-72B-Instruct rag_off rouge1 0.2949108627949336
+Qwen2-72B-Instruct rag_off rouge2 0.04607722599099986
+Qwen2-72B-Instruct rag_off rougeL 0.15083653760305804
+Qwen2-72B-Instruct rag_off all-mpnet-base-v2 0.5798603296279907
+Qwen2-72B-Instruct rag_off all-roberta-large-v1 0.6228970289230347
+Qwen2-72B-Instruct rag_off all-MiniLM-L12-v2 0.5798603296279907
+
+Qwen2-72B-Instruct rag_on rouge1 0.2971949076079925
+Qwen2-72B-Instruct rag_on rouge2 0.04939025306286533
+Qwen2-72B-Instruct rag_on rougeL 0.15399784991510884
+Qwen2-72B-Instruct rag_on all-mpnet-base-v2 0.5890880823135376
+Qwen2-72B-Instruct rag_on all-roberta-large-v1 0.6347386240959167
+Qwen2-72B-Instruct rag_on all-MiniLM-L12-v2 0.5890880823135376
+
+
+BertScore
+
+Llama-3-70b-chat-hf rag_off rouge1 0.28636283568406273
+Llama-3-70b-chat-hf rag_off rouge2 0.044970878100612934
+Llama-3-70b-chat-hf rag_off rougeL 0.1471465283690717
+Llama-3-70b-chat-hf rag_off all-mpnet-base-v2 0.0
+Llama-3-70b-chat-hf rag_off all-roberta-large-v1 0.0
+Llama-3-70b-chat-hf rag_off all-MiniLM-L12-v2 0.0
+Llama-3-70b-chat-hf rag_off bert_score 0.8380778431892395
+
+Llama-3-70b-chat-hf rag_on rouge1 0.3046990343870407
+Llama-3-70b-chat-hf rag_on rouge2 0.06144793812840813
+Llama-3-70b-chat-hf rag_on rougeL 0.16090372354021382
+Llama-3-70b-chat-hf rag_on all-mpnet-base-v2 0.0
+Llama-3-70b-chat-hf rag_on all-roberta-large-v1 0.0
+Llama-3-70b-chat-hf rag_on all-MiniLM-L12-v2 0.0
+Llama-3-70b-chat-hf rag_on bert_score 0.8413684964179993
+
+
+10
+
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rouge1 0.28502287375142027
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rouge2 0.047916509990160915
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off rougeL 0.15022646363786776
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-mpnet-base-v2 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-roberta-large-v1 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_off bert_score 0.8387811779975891
+
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rouge1 0.2830848441347425
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rouge2 0.05246074936624332
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on rougeL 0.14929172367105742
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-mpnet-base-v2 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-roberta-large-v1 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-405B-Instruct-Turbo rag_on bert_score 0.8333662748336792
+
+
+10
+
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rouge1 0.2906939886530432
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rouge2 0.04614456084766396
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off rougeL 0.1495743404723747
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-mpnet-base-v2 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-roberta-large-v1 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_off bert_score 0.8400282859802246
+
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rouge1 0.30348323401750726
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rouge2 0.058548600172092666
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on rougeL 0.1625505441055924
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-mpnet-base-v2 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-roberta-large-v1 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-70B-Instruct-Turbo rag_on bert_score 0.8409458994865417
+
+
+10
+
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rouge1 0.2763006847587762
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rouge2 0.04402568503503805
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off rougeL 0.15184672160198656
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-mpnet-base-v2 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-roberta-large-v1 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_off bert_score 0.8333556056022644
+
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rouge1 0.27190454206438447
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rouge2 0.04837395499356365
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on rougeL 0.14567911528392719
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-mpnet-base-v2 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-roberta-large-v1 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on all-MiniLM-L12-v2 0.0
+Meta-Llama-3.1-8B-Instruct-Turbo rag_on bert_score 0.8153835535049438
+
+
+10
+
+Mixtral-8x7B-Instruct-v0.1 rag_off rouge1 0.27323350063398405
+Mixtral-8x7B-Instruct-v0.1 rag_off rouge2 0.03903352283233111
+Mixtral-8x7B-Instruct-v0.1 rag_off rougeL 0.1397697389594382
+Mixtral-8x7B-Instruct-v0.1 rag_off all-mpnet-base-v2 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_off all-roberta-large-v1 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_off all-MiniLM-L12-v2 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_off bert_score 0.8304085731506348
+
+Mixtral-8x7B-Instruct-v0.1 rag_on rouge1 0.2669596156242176
+Mixtral-8x7B-Instruct-v0.1 rag_on rouge2 0.04743574271021487
+Mixtral-8x7B-Instruct-v0.1 rag_on rougeL 0.1449831595710302
+Mixtral-8x7B-Instruct-v0.1 rag_on all-mpnet-base-v2 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_on all-roberta-large-v1 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_on all-MiniLM-L12-v2 0.0
+Mixtral-8x7B-Instruct-v0.1 rag_on bert_score 0.8301119804382324
+
+
+10
+
+Qwen2-72B-Instruct rag_off rouge1 0.2949108627949336
+Qwen2-72B-Instruct rag_off rouge2 0.04607722599099986
+Qwen2-72B-Instruct rag_off rougeL 0.15083653760305804
+Qwen2-72B-Instruct rag_off all-mpnet-base-v2 0.0
+Qwen2-72B-Instruct rag_off all-roberta-large-v1 0.0
+Qwen2-72B-Instruct rag_off all-MiniLM-L12-v2 0.0
+Qwen2-72B-Instruct rag_off bert_score 0.839492917060852
+
+Qwen2-72B-Instruct rag_on rouge1 0.2971949076079925
+Qwen2-72B-Instruct rag_on rouge2 0.04939025306286533
+Qwen2-72B-Instruct rag_on rougeL 0.15399784991510884
+Qwen2-72B-Instruct rag_on all-mpnet-base-v2 0.0
+Qwen2-72B-Instruct rag_on all-roberta-large-v1 0.0
+Qwen2-72B-Instruct rag_on all-MiniLM-L12-v2 0.0
+Qwen2-72B-Instruct rag_on bert_score 0.8414427638053894
